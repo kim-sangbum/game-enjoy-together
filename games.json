@@ -30,6 +30,16 @@
     "status": "play"
   },
   {
+    "id": "honeybible-rpg",
+    "title": "허니바이블 RPG",
+    "desc": "신약 성경을 읽으며 전신갑주를 모으는 말씀 여행 RPG",
+    "url": "https://honeybible-rpg.step2kse.workers.dev/?v=3",
+    "image": "assets/cards/honeybible-rpg.jpg",
+    "icon": "assets/icons/honeybible-rpg.svg",
+    "age": "초등",
+    "status": "play"
+  },
+  {
     "id": "school",
     "title": "학교 가는 길",
     "desc": "옷 입고 가방 챙겨서 학교에 가요",

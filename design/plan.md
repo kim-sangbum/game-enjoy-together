@@ -45,12 +45,13 @@
 | `chess` | 체스 | play | https://kim-sangbum.github.io/game-chess-maker/ |
 | `hidden-pictures` | 틀린그림찾기 | play | https://kim-sangbum.github.io/game-hidden-pictures/ |
 | `teenieping-runner` | 티니핑 러너 | play | https://kim-sangbum.github.io/game-teenieping-runner/ (배포 설정 추가 필요) |
+| `honeybible-rpg` | 허니바이블 RPG | play | https://honeybible-rpg.step2kse.workers.dev/?v=3 (외부 사이트) |
 | `school` | 학교 가는 길 | soon | — (실제 지도 파일 분리 뒤 배포) |
 | `number-blocks` | 넘버 블록 | planned | — |
 
 ## 5. 완료 기준
-- [ ] 페이지를 열면 콘솔 오류·실패 요청 0개로 카드 5개가 보인다.
-- [ ] `play` 카드 3개는 각각 표의 주소로 연결된다.
+- [ ] 페이지를 열면 콘솔 오류·실패 요청 0개로 카드 6개가 보인다.
+- [ ] `play` 카드 4개는 각각 표의 주소로 연결된다.
 - [ ] `play` 카드를 누르면 그 게임의 횟수가 1 오르고, 새로고침해도 유지된다.
 - [ ] 0번인 게임은 횟수 배지가 보이지 않고, 1번 이상이면 `▶ N번`이 보인다.
 - [ ] `soon`/`planned` 카드는 눌러도 이동하지 않고 횟수도 바뀌지 않는다.
