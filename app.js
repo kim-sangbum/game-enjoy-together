@@ -1,4 +1,4 @@
-// 우리 집 게임방: games.json을 읽어 게임 카드를 그리고, 카드를 누른 횟수를 이 기기에 저장한다.
+// Enjoy Together: games.json을 읽어 게임 카드를 그리고, 카드를 누른 횟수를 이 기기에 저장한다.
 (function () {
   'use strict';
 
