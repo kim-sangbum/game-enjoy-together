@@ -1,0 +1,177 @@
+:root {
+  --bg: #fff7ec;
+  --bg2: #ffe9d6;
+  --card: #ffffff;
+  --ink: #3a2a1f;
+  --muted: #7a6656;
+  --accent: #ff7a59;
+  --ring: #3fa9ff;
+  --shadow: 0 6px 0 rgba(58, 42, 31, .10), 0 12px 24px rgba(58, 42, 31, .10);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 0%, var(--bg2) 0, transparent 40%),
+    radial-gradient(circle at 90% 10%, #e3f3ff 0, transparent 35%),
+    var(--bg);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.top {
+  text-align: center;
+  padding: 32px 16px 8px;
+}
+.top h1 {
+  margin: 0;
+  font-size: clamp(30px, 6vw, 46px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+.logo { display: inline-block; transform: rotate(-8deg); }
+.sub { margin: 8px 0 0; font-size: 18px; color: var(--muted); }
+
+main { max-width: 1180px; margin: 0 auto; padding: 16px; }
+
+.status { text-align: center; font-size: 18px; color: var(--muted); }
+.retry {
+  font: inherit;
+  font-weight: 700;
+  margin-left: 8px;
+  padding: 10px 18px;
+  min-height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+.item { display: flex; min-width: 0; }
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  background: var(--card);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  color: inherit;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform .15s ease, box-shadow .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+a.card:hover { transform: translateY(-4px) rotate(-.4deg); }
+a.card:active { transform: translateY(2px) scale(.98); }
+a.card:focus-visible { outline: 5px solid var(--ring); outline-offset: 4px; }
+
+.media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: #eadfd4;
+}
+.media--empty {
+  background:
+    repeating-linear-gradient(45deg, #eaf7ef 0 18px, #dff2e6 18px 36px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.media-icon { width: 40%; height: auto; max-height: 70%; opacity: .55; }
+.shot { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.ribbon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(58, 42, 31, .85);
+  color: #fff;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.body {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 0 18px;
+  margin-top: -30px;
+  position: relative;
+}
+.icon {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+  background: #fff;
+}
+.text { min-width: 0; padding-top: 30px; }
+.title { margin: 0; font-size: 23px; font-weight: 900; }
+.desc { margin: 4px 0 0; font-size: 15px; color: var(--muted); line-height: 1.4; }
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 18px 16px;
+  margin-top: auto;
+  min-height: 48px;
+}
+.age {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  background: #f5ede5;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.count {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.card--off { cursor: default; }
+.card--off .shot, .card--off .icon { filter: grayscale(.7); opacity: .6; }
+.card--off .title, .card--off .desc { opacity: .65; }
+
+.foot {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 24px 16px 32px;
+}
+
+@media (max-width: 420px) {
+  .grid { grid-template-columns: 1fr; gap: 18px; }
+  main { padding: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+  a.card:hover, a.card:active { transform: none; }
+}

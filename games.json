@@ -1,0 +1,49 @@
+[
+  {
+    "id": "chess",
+    "title": "체스",
+    "desc": "장난감 병사들과 컴퓨터·친구랑 체스 대결",
+    "url": "https://kim-sangbum.github.io/game-chess-maker/",
+    "image": "assets/cards/chess.jpg",
+    "icon": "assets/icons/chess.svg",
+    "age": "6세+",
+    "status": "play"
+  },
+  {
+    "id": "hidden-pictures",
+    "title": "틀린그림찾기",
+    "desc": "두 그림에서 다른 곳을 찾아 콕 눌러요",
+    "url": "https://kim-sangbum.github.io/game-hidden-pictures/",
+    "image": "assets/cards/hidden-pictures.jpg",
+    "icon": "assets/icons/hidden-pictures.svg",
+    "age": "5세+",
+    "status": "play"
+  },
+  {
+    "id": "teenieping-runner",
+    "title": "티니핑 러너",
+    "desc": "숫자 문을 골라 친구를 모으고 무지개 계단을 올라요",
+    "url": "https://kim-sangbum.github.io/game-teenieping-runner/",
+    "image": "assets/cards/teenieping-runner.jpg",
+    "icon": "assets/icons/teenieping-runner.svg",
+    "age": "5세+",
+    "status": "play"
+  },
+  {
+    "id": "school",
+    "title": "학교 가는 길",
+    "desc": "옷 입고 가방 챙겨서 학교에 가요",
+    "image": "assets/cards/school.jpg",
+    "icon": "assets/icons/school.svg",
+    "age": "7세+",
+    "status": "soon"
+  },
+  {
+    "id": "number-blocks",
+    "title": "넘버 블록",
+    "desc": "숫자 블록을 쌓으며 놀아요",
+    "icon": "assets/icons/number-blocks.svg",
+    "age": "5세+",
+    "status": "planned"
+  }
+]
