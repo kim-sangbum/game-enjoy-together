@@ -20,6 +20,8 @@ export default async (t) => {
     && urls['hidden-pictures'] === 'https://kim-sangbum.github.io/game-hidden-pictures/'
     && urls['teenieping-runner'] === 'https://kim-sangbum.github.io/game-teenieping-runner/');
   t.check('처음엔 횟수 배지 없음', (await t.js(`document.querySelectorAll('.count').length`)) === 0);
+  // 실제 주소에서는 그림 내려받기에 시간이 걸리므로 다 받을 때까지 기다린 뒤 확인한다
+  await t.waitFor(`[...document.images].every(i => i.complete)`, { timeout: 15000 }).catch(() => {});
   t.check('이미지·아이콘 모두 로드', await t.js(`[...document.images].every(i => i.complete && i.naturalWidth > 0)`));
   await t.shot('home', '처음 화면');
 
