@@ -53,10 +53,11 @@
     "id": "school",
     "title": "학교 가는 길",
     "desc": "옷 입고 가방 챙겨서 학교에 가요",
+    "url": "https://kim-sangbum.github.io/game-school/",
     "image": "assets/cards/school.jpg",
     "icon": "assets/icons/school.svg",
     "age": "7세+",
-    "status": "soon"
+    "status": "play"
   },
   {
     "id": "number-blocks",

@@ -1,7 +1,7 @@
 // 포털 완료 기준 확인 (design/plan.md 5장)
 // 실행: node <skill>/scripts/tool.mjs run tests/hub.mjs --site . --base /game-enjoy-together/ --out test-results/hub
-const PLAY = ['chess', 'hidden-pictures', 'teenieping-runner', 'honeybible-rpg', 'clock'];
-const OFF = ['school', 'number-blocks'];
+const PLAY = ['chess', 'hidden-pictures', 'teenieping-runner', 'honeybible-rpg', 'clock', 'school'];
+const OFF = ['number-blocks'];
 
 export default async (t) => {
   // 외부 게임 주소로 실제 이동하지 않도록, 클릭 시 이동만 막고 횟수 저장은 그대로 둔다.
@@ -20,7 +20,8 @@ export default async (t) => {
     && urls['hidden-pictures'] === 'https://kim-sangbum.github.io/game-hidden-pictures/'
     && urls['teenieping-runner'] === 'https://kim-sangbum.github.io/game-teenieping-runner/'
     && urls['honeybible-rpg'] === 'https://honeybible-rpg.step2kse.workers.dev/?v=3'
-    && urls.clock === 'https://kim-sangbum.github.io/enjoy-together-clock/');
+    && urls.clock === 'https://kim-sangbum.github.io/enjoy-together-clock/'
+    && urls.school === 'https://kim-sangbum.github.io/game-school/');
   t.check('처음엔 횟수 배지 없음', (await t.js(`document.querySelectorAll('.count').length`)) === 0);
   // 실제 주소에서는 그림 내려받기에 시간이 걸리므로 다 받을 때까지 기다린 뒤 확인한다
   await t.waitFor(`[...document.images].every(i => i.complete)`, { timeout: 15000 }).catch(() => {});
