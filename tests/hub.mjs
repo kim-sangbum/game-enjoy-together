@@ -1,6 +1,6 @@
 // 포털 완료 기준 확인 (design/plan.md 5장)
 // 실행: node <skill>/scripts/tool.mjs run tests/hub.mjs --site . --base /game-enjoy-together/ --out test-results/hub
-const PLAY = ['chess', 'hidden-pictures', 'teenieping-runner', 'honeybible-rpg'];
+const PLAY = ['chess', 'hidden-pictures', 'teenieping-runner', 'honeybible-rpg', 'clock'];
 const OFF = ['school', 'number-blocks'];
 
 export default async (t) => {
@@ -14,12 +14,13 @@ export default async (t) => {
   await t.reload();
   await t.waitForSelector('.card');
 
-  t.check('카드 6개', (await t.js(`document.querySelectorAll('.card').length`)) === 6);
+  t.check('카드 7개', (await t.js(`document.querySelectorAll('.card').length`)) === 7);
   const urls = await t.js(`Object.fromEntries([...document.querySelectorAll('a.card')].map(a => [a.dataset.id, a.href]))`);
   t.check('플레이 카드 주소', urls.chess === 'https://kim-sangbum.github.io/game-chess-maker/'
     && urls['hidden-pictures'] === 'https://kim-sangbum.github.io/game-hidden-pictures/'
     && urls['teenieping-runner'] === 'https://kim-sangbum.github.io/game-teenieping-runner/'
-    && urls['honeybible-rpg'] === 'https://honeybible-rpg.step2kse.workers.dev/?v=3');
+    && urls['honeybible-rpg'] === 'https://honeybible-rpg.step2kse.workers.dev/?v=3'
+    && urls.clock === 'https://kim-sangbum.github.io/enjoy-together-clock/');
   t.check('처음엔 횟수 배지 없음', (await t.js(`document.querySelectorAll('.count').length`)) === 0);
   // 실제 주소에서는 그림 내려받기에 시간이 걸리므로 다 받을 때까지 기다린 뒤 확인한다
   await t.waitFor(`[...document.images].every(i => i.complete)`, { timeout: 15000 }).catch(() => {});

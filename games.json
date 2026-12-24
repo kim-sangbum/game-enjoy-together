@@ -40,6 +40,16 @@
     "status": "play"
   },
   {
+    "id": "clock",
+    "title": "시계 맞추기",
+    "desc": "시계를 보고 몇 시 몇 분인지 맞혀요",
+    "url": "https://kim-sangbum.github.io/enjoy-together-clock/",
+    "image": "assets/cards/clock.jpg",
+    "icon": "assets/icons/clock.svg",
+    "age": "6세+",
+    "status": "play"
+  },
+  {
     "id": "school",
     "title": "학교 가는 길",
     "desc": "옷 입고 가방 챙겨서 학교에 가요",
