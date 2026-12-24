@@ -51,12 +51,12 @@
   },
   {
     "id": "school",
-    "title": "학교 가는 길",
-    "desc": "옷 입고 가방 챙겨서 학교에 가요",
+    "title": "두근두근 1학년",
+    "desc": "가방 챙기기부터 수업, 급식까지 1학년 하루를 미리 해 봐요",
     "url": "https://kim-sangbum.github.io/game-school/",
     "image": "assets/cards/school.jpg",
     "icon": "assets/icons/school.svg",
-    "age": "7세+",
+    "age": "예비 초등",
     "status": "play"
   },
   {

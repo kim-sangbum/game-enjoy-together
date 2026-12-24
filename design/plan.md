@@ -47,7 +47,7 @@
 | `teenieping-runner` | 티니핑 러너 | play | https://kim-sangbum.github.io/game-teenieping-runner/ (배포 설정 추가 필요) |
 | `honeybible-rpg` | 허니바이블 RPG | play | https://honeybible-rpg.step2kse.workers.dev/?v=3 (외부 사이트) |
 | `clock` | 시계 맞추기 | play | https://kim-sangbum.github.io/enjoy-together-clock/ |
-| `school` | 학교 가는 길 | play | https://kim-sangbum.github.io/game-school/ |
+| `school` | 두근두근 1학년 | play | https://kim-sangbum.github.io/game-school/ |
 | `number-blocks` | 넘버 블록 | planned | — |
 
 ## 5. 완료 기준
